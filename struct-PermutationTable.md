@@ -3,6 +3,8 @@
 # `PermutationTable`
 An 8-bit permutation table useful for generating pseudo-random hash values. 
 
+![](https://github.com/kelvin13/noise/blob/master/tests/banner_voronoi2d.png)
+> *Permutation tables can be used, among other things, to hash [cell noise](struct-CellNoise2D#func-closest_point_-xdouble-_-ydouble---pointint-int-r2double) to produce a [Voronoi diagram](https://en.wikipedia.org/wiki/Voronoi_diagram).*
 ***
 
 ## Symbols 
