@@ -5,6 +5,8 @@ A point sampler capable of producing uniform and roughly-evenly spaced pseudo-ra
 
 Disk samples are not a noise field — its generation is inherently sequential, as opposed to most procedural noise fields which are embarrassingly parallel. Thus, disk samples have no concept of *evaluation*; the entire sample set must be generated as a whole.
 
+Disk samples have an internal state, which is advanced every time the point generator is run. In many ways, disk samples have more in common with pseudo-random number generators than they do with procedural noise fields.
+
 ![](https://github.com/kelvin13/noise/blob/master/tests/banner_disk2d.png)
 ***
 
