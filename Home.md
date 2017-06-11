@@ -33,7 +33,7 @@ Generate and combine commonly used procedural noise patterns and distributions.
 > A point sampler capable of producing uniform and roughly-evenly spaced pseudo-random point distributions in the plane. Disk sampling is sometimes referred to as [Poisson sampling](https://en.wikipedia.org/wiki/Supersampling#Poisson_disc).
 
 #### `struct` [`FBM`](struct-FBM)
-> A generic fractal noise generator, capable of overlaying multiple instances of procedural noise at increasing frequencies.
+> A generic [fractal brownian motion](https://thebookofshaders.com/13/) noise generator, capable of overlaying multiple instances of procedural [noise](protocol-Noise) at increasing frequencies.
 
 #### `struct` [`PermutationTable`](struct-PermutationTable)
 > An 8-bit permutation table useful for generating pseudo-random hash values.
