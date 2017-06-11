@@ -5,6 +5,7 @@ A type of two-dimensional gradient noise (sometimes called [Perlin noise](https:
 
 In almost all cases, super-simplex noise should be preferred.
 
+![](https://github.com/kelvin13/noise/blob/master/tests/banner_simplex2d.png)
 *** 
 
 ## Symbols 
