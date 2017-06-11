@@ -19,13 +19,13 @@ In almost all cases, super-simplex noise should be preferred over its predecesso
 ### Instance methods 
 
 #### `func `[`evaluate`](protocol-Noise#func-evaluate_-xdouble-_-ydouble---double)`(_ x:Double, _ y:Double) -> Double`
-> Evaluates the super-simplex noise at the given coordinate.
+> Evaluates the super-simplex noise field at the given coordinates.
 
 #### `func `[`evaluate`](protocol-Noise#func-evaluate_-xdouble-_-ydouble-_-zdouble---double)`(_ x:Double, _ y:Double, _:Double) -> Double`
-> Evaluates the super-simplex noise field at the given coordinate. The third coordinate is ignored.
+> Evaluates the super-simplex noise field at the given coordinates. The third coordinate is ignored.
 
 #### `func `[`evaluate`](protocol-Noise#func-evaluate_-xdouble-_-ydouble-_-zdouble-_-wdouble---double)`(_ x:Double, _ y:Double, _:Double, _:Double) -> Double`
-> Evaluates the super-simplex noise field at the given coordinate. The third and fourth coordinates are ignored.
+> Evaluates the super-simplex noise field at the given coordinates. The third and fourth coordinates are ignored.
 
 #### `func `[`sample_area`](protocol-Noise#func-sample_areawidthint-heightint---double-double-double)`(width:Int, height:Int) -> [(Double, Double, Double)]` 
 > Evaluates the noise field over the given area, starting from the origin, and extending over the first quadrant, taking unit steps in both directions. Although the `x` and `y` coordinates are returned, the output vector is guaranteed to be in row-major order.
