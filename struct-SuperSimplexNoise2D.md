@@ -5,6 +5,7 @@ A type of two-dimensional gradient noise (sometimes called [Perlin noise](https:
 
 In almost all cases, super-simplex noise should be preferred over its predecessors. Super-simplex noise runs about 25% faster than its simplex predecessor, and produces higher quality gradient noise. Super-simplex noise also comes in a [three-dimensional](struct-SuperSimplexNoise3D) version.
 
+![](https://github.com/kelvin13/noise/blob/master/tests/banner_supersimplex2d.png)
 *** 
 
 ## Symbols 
