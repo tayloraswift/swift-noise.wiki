@@ -1,7 +1,7 @@
 ###### Structure 
 
 # `SimplexNoise2D`
-A type of two-dimensional gradient noise (sometimes called [Perlin noise](https://en.wikipedia.org/wiki/Perlin_noise)), suitable for texturing two-dimensional planes. Simplex noise is supported in the library mainly because it has historical significance; it has since been superseded by the less popular, but more powerful and more efficient [super-simplex noise](struct-SuperSimplexNoise2D). 
+A type of two-dimensional gradient noise (sometimes called [Perlin noise](https://en.wikipedia.org/wiki/Perlin_noise)), suitable for texturing two-dimensional planes. Simplex noise was originally an open-source improvement on the classical Perlin gradient noise algorithm, and thus is often referred to as OpenSimplex noise, to distinguish it from a patented variant of simplex noise. Simplex noise is supported in the library mainly because it has historical significance; it has since been superseded by the less popular, but more powerful and more efficient [super-simplex noise](struct-SuperSimplexNoise2D). 
 
 In almost all cases, super-simplex noise should be preferred.
 
