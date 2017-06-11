@@ -5,6 +5,7 @@ A type of three-dimensional gradient noise (sometimes called [Perlin noise](http
 
 Three-dimensional super-simplex noise generally looks somewhat better visually than its [two-dimensional](struct-SuperSimplexNoise2D) counterpart, but runs about 20% slower.
 
+![](https://github.com/kelvin13/noise/blob/master/tests/banner_supersimplex3d.png)
 *** 
 
 ## Symbols 
