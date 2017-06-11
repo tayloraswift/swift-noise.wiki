@@ -7,7 +7,7 @@ Unlike many other cell noise implementations, *Noise-Swift*’s implementation s
 
 Three dimensional cell noise is approximately three to four times slower than its [two-dimensional version](struct-CellNoise2D), but has a vastly superior visual appearance, even when sampled in two dimensions.
 
-![](https://github.com/kelvin13/noise/tests/banner_cell3d.png)
+![](https://github.com/kelvin13/noise/blob/master/tests/banner_cell3d.png)
 *** 
 
 ## Symbols 
