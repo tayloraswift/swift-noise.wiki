@@ -3,6 +3,7 @@
 # `FBM`
 A generic [fractal brownian motion](https://thebookofshaders.com/13/) noise generator, capable of overlaying multiple instances of procedural [noise](protocol-Noise) at increasing frequencies.
 
+![](https://github.com/kelvin13/noise/blob/master/tests/banner_FBM.png)
 *** 
 
 ## Symbols 
