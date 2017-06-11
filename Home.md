@@ -30,7 +30,7 @@ Generate and combine commonly used procedural noise patterns and distributions.
 > A type of three-dimensional cellular noise (sometimes called [Worley noise](https://en.wikipedia.org/wiki/Worley_noise), or Voronoi noise), suitable for texturing arbitrary three-dimensional objects.
 
 #### `struct` [`DiskSampler2D`](struct-DiskSampler2D)
-> A point noise generator capable of producing uniform and roughly-evenly spaced pseudo-random point distributions in the plane. Disk sampling is sometimes referred to as [Poisson sampling](https://en.wikipedia.org/wiki/Supersampling#Poisson_disc).
+> A point sampler capable of producing uniform and roughly-evenly spaced pseudo-random point distributions in the plane. Disk sampling is sometimes referred to as [Poisson sampling](https://en.wikipedia.org/wiki/Supersampling#Poisson_disc).
 
 #### `struct` [`FBM`](struct-FBM)
 > A generic fractal noise generator, capable of overlaying multiple instances of procedural noise at increasing frequencies.
