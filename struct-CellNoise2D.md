@@ -7,6 +7,7 @@ Unlike many other cell noise implementations, *Noise-Swift*’s implementation s
 
 Cell noise has a three-dimensional version, [`CellNoise2D`](struct-CellNoise2D).
 
+![](https://github.com/kelvin13/noise/blob/master/tests/banner_cell2d.png)
 *** 
 
 ## Symbols 
