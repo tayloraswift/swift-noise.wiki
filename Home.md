@@ -1,7 +1,7 @@
 ###### Module 
 # Noise 
 
-Generate and compose commonly used procedural noise patterns and distributions.
+Generate and combine commonly used procedural noise patterns and distributions.
 ***
 
 ## Symbols 
