@@ -5,7 +5,9 @@ A type of three-dimensional cellular noise (sometimes called [Worley noise](http
 
 Unlike many other cell noise implementations, *Noise*’s implementation samples all relevant generating-points, preventing artifacts or discontinuities from ever appearing in the noise. Accordingly, *Noise*’s implementation is heavily optimized to prevent the additional edge cases from impacting the performance of the cell noise.
 
-Three dimensional cell noise is approximately three to four times slower than its [two-dimensional version](struct-CellNoise2D), but has a vastly superior visual appearance, even when sampled in two dimensions.
+Three dimensional cell noise is approximately three to four times slower than its [two-dimensional version](struct-CellNoise2D), but has a vastly superior visual appearance, even when sampled in two dimensions. 
+
+`CellNoise3D` is analogous to [Blender Voronoi noise](https://docs.blender.org/manual/en/dev/render/blender_render/textures/types/procedural/voronoi.html), with the *Distance Squared* metric. The frequency of Blender Voronoi noise is identical to that of `CellNoise3D`; its amplitude is approximately `10/3` that of `CellNoise3D`.
 
 ![](https://github.com/kelvin13/noise/blob/master/tests/banner_cell3d.png)
 *** 
