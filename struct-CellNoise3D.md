@@ -7,7 +7,7 @@ Unlike many other cell noise implementations, *Noise*’s implementation samples
 
 Three dimensional cell noise is approximately three to four times slower than its [two-dimensional version](struct-CellNoise2D), but has a vastly superior visual appearance, even when sampled in two dimensions. 
 
-`CellNoise3D` is analogous to [Blender Voronoi noise](https://docs.blender.org/manual/en/dev/render/blender_render/textures/types/procedural/voronoi.html), with the *Distance Squared* metric. The frequency of Blender Voronoi noise is identical to that of `CellNoise3D`; its amplitude is approximately `10/3` that of `CellNoise3D`.
+`CellNoise3D` is analogous to [Blender Voronoi noise](https://docs.blender.org/manual/en/dev/render/cycles/nodes/types/textures/voronoi.html), with the *Distance Squared* metric. The *Scale* of Blender Voronoi noise is identical to the `frequency` of `CellNoise3D`; its range is approximately `0 ... 10/3` in `CellNoise3D` units.
 
 ![](https://github.com/kelvin13/noise/blob/master/tests/banner_cell3d.png)
 *** 
