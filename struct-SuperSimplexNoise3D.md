@@ -5,6 +5,8 @@ A type of three-dimensional gradient noise (sometimes called [Perlin noise](http
 
 Three-dimensional super-simplex noise generally looks somewhat better visually than its [two-dimensional](struct-SuperSimplexNoise2D) counterpart, but runs about 20% slower.
 
+`SuperSimplexNoise3D` is *similar* (but not identical) to [Blender Perlin noise](https://docs.blender.org/manual/en/dev/render/cycles/nodes/types/textures/noise.html). The *Scale* of Blender Perlin noise is approximately equivalent to `5/4` the `frequency` of `SuperSimplexNoise3D`. The range of Blender Perlin noise is approximately `0.1875 ... 0.8125` in `SuperSimplexNoise3D` units.
+
 ![](https://github.com/kelvin13/noise/blob/master/tests/banner_supersimplex3d.png)
 *** 
 
