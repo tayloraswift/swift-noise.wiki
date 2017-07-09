@@ -1,0 +1,1 @@
+[**1.0.0 API reference**](github.com/kelvin13/noise/doc/1.0.0)
